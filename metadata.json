@@ -1,0 +1,6 @@
+{
+  "name": "إمبوستر",
+  "description": "لعبة إمبوستر أوف لاين باللهجة العراقية مع أكثر من 640 كلمة ومثل وسالفة عراقية عبر 16 فئة، تمرير الهاتف السري، ومؤقت النقاش والتصويت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
